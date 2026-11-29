@@ -252,7 +252,7 @@
                 "id": 485474441,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-28T09:26:45Z",
+                "last_commit": "2026-11-28T10:34:09Z",
                 "open_issues": 26,
                 "owner": "gdsfactory",
                 "repo": "skywater130",
@@ -307,7 +307,7 @@
             "open_issues": 65,
             "owner": "gdsfactory",
             "repo": "gdsfactory",
-            "stars": 1109,
+            "stars": 1111,
             "topics": [
               "3d-printing",
               "cad",
@@ -737,7 +737,7 @@
                     "open_issues": 98,
                     "owner": "ElmerCSC",
                     "repo": "elmerfem",
-                    "stars": 1790,
+                    "stars": 1793,
                     "topics": [
                       "acoustics",
                       "electromagnetics",
@@ -774,7 +774,7 @@
                     "open_issues": 24,
                     "owner": "deepmodeling",
                     "repo": "jax-fem",
-                    "stars": 787,
+                    "stars": 788,
                     "topics": [
                       "differentiable-programming",
                       "finite-element-methods",
@@ -796,7 +796,7 @@
                     "id": 97575701,
                     "language": "C++",
                     "license": "LGPL-2.1",
-                    "last_commit": "2026-11-27T18:53:47Z",
+                    "last_commit": "2026-11-28T11:50:40Z",
                     "open_issues": 30,
                     "owner": "NGSolve",
                     "repo": "ngsolve",
@@ -835,7 +835,7 @@
                     "open_issues": 85,
                     "owner": "flexcompute",
                     "repo": "tidy3d",
-                    "stars": 377,
+                    "stars": 378,
                     "topics": [
                       "electromagnetics",
                       "fdtd",
@@ -1237,10 +1237,10 @@
                     "language": "C++",
                     "license": "GPL-2.0",
                     "last_commit": "2026-11-25T01:19:35Z",
-                    "open_issues": 397,
+                    "open_issues": 399,
                     "owner": "NanoComp",
                     "repo": "meep",
-                    "stars": 1867,
+                    "stars": 1866,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T13:42:00.894Z"
@@ -1297,7 +1297,7 @@
                     "open_issues": 47,
                     "owner": "ymahlau",
                     "repo": "fdtdx",
-                    "stars": 382,
+                    "stars": 383,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T13:42:00.894Z"
@@ -1318,7 +1318,7 @@
                     "open_issues": 85,
                     "owner": "flexcompute",
                     "repo": "tidy3d",
-                    "stars": 377,
+                    "stars": 378,
                     "topics": [
                       "electromagnetics",
                       "fdtd",
@@ -1943,7 +1943,7 @@
                     "open_issues": 77,
                     "owner": "optiland",
                     "repo": "optiland",
-                    "stars": 1101,
+                    "stars": 1102,
                     "topics": [
                       "differentiable-programming",
                       "geometrical-optics",
@@ -2012,7 +2012,7 @@
                     "id": 109168474,
                     "language": "Python",
                     "license": "BSD-3-Clause",
-                    "last_commit": "2026-11-27T05:34:43Z",
+                    "last_commit": "2026-11-29T06:40:35Z",
                     "open_issues": 8,
                     "owner": "mjhoptics",
                     "repo": "ray-optics",
@@ -2037,7 +2037,7 @@
                     "open_issues": 2,
                     "owner": "DCC-Lab",
                     "repo": "RayTracing",
-                    "stars": 356,
+                    "stars": 357,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T13:42:00.894Z"
@@ -2809,7 +2809,7 @@
                 "open_issues": 4,
                 "owner": "vincentlv",
                 "repo": "DimmiLitho",
-                "stars": 85,
+                "stars": 86,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:42:00.894Z"
@@ -3022,7 +3022,7 @@
                 "id": 137013205,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-28T09:35:44Z",
+                "last_commit": "2026-11-28T11:34:57Z",
                 "open_issues": 45,
                 "owner": "ehpor",
                 "repo": "hcipy",
@@ -3524,11 +3524,11 @@
                 "id": 204086862,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T04:32:27Z",
-                "open_issues": 1212,
+                "last_commit": "2026-11-29T04:32:10Z",
+                "open_issues": 1214,
                 "owner": "streamlit",
                 "repo": "streamlit",
-                "stars": 46529,
+                "stars": 46548,
                 "topics": [
                   "agents",
                   "business-intelligence",
@@ -3563,7 +3563,7 @@
                 "open_issues": 333,
                 "owner": "voila-dashboards",
                 "repo": "voila",
-                "stars": 5952,
+                "stars": 5951,
                 "topics": [
                   "dashboarding",
                   "jupyter",
@@ -3623,7 +3623,7 @@
                 "open_issues": 98,
                 "owner": "kieler",
                 "repo": "elkjs",
-                "stars": 2917,
+                "stars": 2921,
                 "topics": [
                   "diagram-layout",
                   "graph-layout",
@@ -3780,7 +3780,7 @@
                 "open_issues": 203,
                 "owner": "google",
                 "repo": "skywater-pdk",
-                "stars": 3817,
+                "stars": 3819,
                 "topics": [
                   "asic",
                   "asic-library",
@@ -3818,7 +3818,7 @@
             "open_issues": 103,
             "owner": "sindresorhus",
             "repo": "awesome",
-            "stars": 544116,
+            "stars": 544648,
             "topics": [
               "awesome",
               "awesome-list",
@@ -3841,11 +3841,11 @@
             "id": 36633370,
             "language": null,
             "license": "NOASSERTION",
-            "last_commit": "2026-11-25T21:13:27Z",
+            "last_commit": "2026-11-28T14:55:37Z",
             "open_issues": 0,
             "owner": "awesome-selfhosted",
             "repo": "awesome-selfhosted",
-            "stars": 341228,
+            "stars": 341531,
             "topics": [
               "awesome",
               "awesome-list",
@@ -3875,7 +3875,7 @@
             "open_issues": 40,
             "owner": "kitspace",
             "repo": "awesome-electronics",
-            "stars": 8406,
+            "stars": 8407,
             "topics": [
               "altium",
               "awesome",
@@ -3943,7 +3943,7 @@
             "language": "Python",
             "license": "CC0-1.0",
             "last_commit": "2026-07-20T10:32:58Z",
-            "open_issues": 23,
+            "open_issues": 24,
             "owner": "nschloe",
             "repo": "awesome-scientific-computing",
             "stars": 1607,
@@ -3985,7 +3985,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T09:43:00.865Z",
+    "last_updated": "2026-11-29T09:45:37.946Z",
     "original_repository_info": {
       "archived": false,
       "description": "😎 curated list of open source photonics projects",
