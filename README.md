@@ -21,10 +21,10 @@ If you are new to Git and Python I recommend reading this [article](https://ligh
 
 ## layout
 
-* [klayout](https://github.com/KLayout/klayout) ⭐ 1,281 | 🐛 220 | 🌐 C++ | 📅 2026-11-30 - layout viewer with python API
+* [klayout](https://github.com/KLayout/klayout) ⭐ 1,281 | 🐛 221 | 🌐 C++ | 📅 2026-11-30 - layout viewer with python API
   * [siepic-tools](https://github.com/lukasc-ubc/SiEPIC-Tools) ⭐ 283 | 🐛 84 | 🌐 Python | 📅 2025-10-10 - code driven PCells and GUI driven layouts.
-  * [KQcircuits](https://github.com/iqm-finland/KQCircuits) ⭐ 206 | 🐛 11 | 🌐 Python | 📅 2026-09-02 - Quantum circuits pdk.
-  * [kfactory](https://github.com/gdsfactory/kfactory) ⭐ 67 | 🐛 18 | 🌐 Python | 📅 2026-11-14
+  * [KQcircuits](https://github.com/iqm-finland/KQCircuits) ⭐ 206 | 🐛 11 | 🌐 Python | 📅 2026-12-02 - Quantum circuits pdk.
+  * [kfactory](https://github.com/gdsfactory/kfactory) ⭐ 67 | 🐛 19 | 🌐 Python | 📅 2026-11-14
   * [siepic-ebeam-pdk](https://github.com/lukasc-ubc/SiEPIC_EBeam_PDK) ⭐ 30 | 🐛 2 | 🌐 Logos | 📅 2024-10-14
   * [zero-pdk](https://github.com/lightwave-lab/zeropdk) ⭐ 28 | 🐛 2 | 🌐 Python | 📅 2023-01-23 - klayout pure python pdk.
   * [klayout cross-section in python](https://github.com/gdsfactory/klayout_pyxs) ⭐ 19 | 🐛 8 | 🌐 Python | 📅 2026-10-01 - Port from ruby to python to xsection macro
@@ -35,9 +35,9 @@ If you are new to Git and Python I recommend reading this [article](https://ligh
   * [gds3xtrude](https://codeberg.org/tok)
   * [klayout python](https://github.com/shamil777/KLayout-python)
 
-* [gdsfactory](https://gdsfactory.github.io/gdsfactory/) [code](https://github.com/gdsfactory/gdsfactory) ⭐ 1,117 | 🐛 83 | 🌐 Python | 📅 2026-12-01 - includes plugins to other tools.
-  * [skywater130](https://gdsfactory.github.io/skywater130) and [code](https://github.com/gdsfactory/skywater130) ⭐ 70 | 🐛 28 | 🌐 Python | 📅 2026-12-01
-  * [ubcpdk](https://gdsfactory.github.io/ubc) and [code](https://github.com/gdsfactory/ubc) ⭐ 39 | 🐛 12 | 🌐 Python | 📅 2026-12-01
+* [gdsfactory](https://gdsfactory.github.io/gdsfactory/) [code](https://github.com/gdsfactory/gdsfactory) ⭐ 1,117 | 🐛 92 | 🌐 Python | 📅 2026-12-01 - includes plugins to other tools.
+  * [skywater130](https://gdsfactory.github.io/skywater130) and [code](https://github.com/gdsfactory/skywater130) ⭐ 70 | 🐛 29 | 🌐 Python | 📅 2026-12-02
+  * [ubcpdk](https://gdsfactory.github.io/ubc) and [code](https://github.com/gdsfactory/ubc) ⭐ 39 | 🐛 13 | 🌐 Python | 📅 2026-12-02
   * [gplugins](https://gdsfactory.github.io/gplugins)
   * [gf180](https://gdsfactory.github.io/gf180)
   * [vtt](https://gdsfactory.github.io/vtt)
@@ -45,7 +45,7 @@ If you are new to Git and Python I recommend reading this [article](https://ligh
 * [gdstk](https://github.com/heitzmann/gdstk) ⚠️ Archived - faster than gdspy (from same author)
   * [pyphotonics](https://github.com/rohanku/pyphotonics) ⭐ 5 | 🐛 2 | 🌐 Python | 📅 2022-07-09
 
-* [qiskit-metal](https://github.com/Qiskit/qiskit-metal) ⭐ 438 | 🐛 7 | 🌐 Python | 📅 2026-11-25 - IBM superconducting based qubits.
+* [qiskit-metal](https://github.com/Qiskit/qiskit-metal) ⭐ 440 | 🐛 13 | 🌐 Python | 📅 2026-11-25 - IBM superconducting based qubits.
 
 * [gdspy based tools](https://github.com/heitzmann/gdspy) ⚠️ Archived
   * [phidl](https://github.com/amccaugh/phidl) ⭐ 236 | 🐛 5 | 🌐 Python | 📅 2025-08-08 - made for superconducting detectors
@@ -75,9 +75,9 @@ If you are new to Git and Python I recommend reading this [article](https://ligh
 * mode solver:
 
   * Finite Element
-    * [elmer](https://github.com/elmercsc/elmerfem) ⭐ 1,801 | 🐛 100 | 🌐 Fortran | 📅 2026-12-01
-    * [jax-fem](https://github.com/deepmodeling/jax-fem) ⭐ 791 | 🐛 24 | 🌐 Python | 📅 2026-10-09
-    * [ngsolve](https://github.com/NGSolve/ngsolve) ⭐ 596 | 🐛 30 | 🌐 C++ | 📅 2026-12-01
+    * [elmer](https://github.com/elmercsc/elmerfem) ⭐ 1,805 | 🐛 99 | 🌐 Fortran | 📅 2026-12-02
+    * [jax-fem](https://github.com/deepmodeling/jax-fem) ⭐ 790 | 🐛 24 | 🌐 Python | 📅 2026-10-09
+    * [ngsolve](https://github.com/NGSolve/ngsolve) ⭐ 596 | 🐛 30 | 🌐 C++ | 📅 2026-12-02
     * [femwell](https://helgegehring.github.io/femwell/)
     * [palace](https://awslabs.github.io/palace/stable/)
 
@@ -107,12 +107,12 @@ If you are new to Git and Python I recommend reading this [article](https://ligh
     * [BOSIM](https://eexu.home.ece.ust.hk/BOSIM.html)
   * [Sipkit](https://github.com/Photonic-Architecture-Laboratories/si-photonics-toolkit) ⭐ 16 | 🐛 1 | 🌐 Python | 📅 2025-07-02 - A JAX-compatible toolkit providing fundamental waveguide and material properties to aid in the design of silicon photonic components.
   * FDTD - Finite differences time domain.
-    * [meep FDTD](https://github.com/NanoComp/meep) ⭐ 1,868 | 🐛 399 | 🌐 C++ | 📅 2026-11-29
+    * [meep FDTD](https://github.com/NanoComp/meep) ⭐ 1,868 | 🐛 399 | 🌐 C++ | 📅 2026-12-02
       * [meep ipkiss integration](https://github.com/luceda/ipkiss_meep_integration) ⭐ 12 | 🐛 0 | 🌐 Python | 📅 2019-06-20
       * [grating coupler example](https://github.com/simbilod/grating_coupler_meep) ⭐ 12 | 🐛 0 | 🌐 Python | 📅 2022-07-10
       * [meep docker image](https://hub.docker.com/r/mochen4/meepdocker) - [code](https://github.com/mochen4/meepdocker) ⭐ 1 | 🐛 0 | 📅 2021-09-19
     * [Python 3D FDTD simulator](https://github.com/flaport/fdtd) ⭐ 729 | 🐛 28 | 🌐 Python | 📅 2025-09-22 - Written in PyTorch.
-    * [fdtdx](https://github.com/ymahlau/fdtdx) ⭐ 385 | 🐛 47 | 🌐 Python | 📅 2026-11-19
+    * [fdtdx](https://github.com/ymahlau/fdtdx) ⭐ 386 | 🐛 47 | 🌐 Python | 📅 2026-11-19
     * tidy3d client [docs](https://docs.simulation.cloud/projects/tidy3d/en/latest/) and [code](https://github.com/flexcompute/tidy3d) ⭐ 379 | 🐛 85 | 🌐 Python | 📅 2026-11-30 - Server is propietary.
     * [fdtdz](https://github.com/spinsphotonics/fdtdz) ⭐ 162 | 🐛 6 | 🌐 C++ | 📅 2025-02-08
     * [emopt FDTD](https://github.com/anstmichaels/emopt) ⭐ 124 | 🐛 9 | 🌐 Python | 📅 2026-02-17
@@ -152,9 +152,9 @@ If you are new to Git and Python I recommend reading this [article](https://ligh
     * [NIDN](https://github.com/esa/NIDN) ⭐ 55 | 🐛 11 | 🌐 Jupyter Notebook | 📅 2023-10-31 - Inverse design of metamaterials, photonic crystals, ... using PyTorch
     * A Neural Operator-based Surrogate Solver for Free-Form Electromagnetic Inverse Design \[[Paper](https://arxiv.org/pdf/2302.01934.pdf)] \[[Github](https://github.com/tfp-photonics/neurop_invdes) ⭐ 53 | 🐛 1 | 🌐 Python | 📅 2024-02-28]
   * ray tracing:
-    * [optiland](https://github.com/HarrisonKramer/optiland) ⭐ 1,108 | 🐛 83 | 🌐 Python | 📅 2026-11-25 - Comprehensive optical design with GPU-accelerated ray tracing via PyTorch
-    * [scattering tools](https://github.com/rafael-fuente/diffractsim) ⭐ 1,087 | 🐛 23 | 🌐 Python | 📅 2026-07-24
-    * [rayoptics](https://github.com/mjhoptics/ray-optics) ⭐ 420 | 🐛 8 | 🌐 Python | 📅 2026-11-30 - Optical design and analysis in Python
+    * [optiland](https://github.com/HarrisonKramer/optiland) ⭐ 1,109 | 🐛 75 | 🌐 Python | 📅 2026-12-01 - Comprehensive optical design with GPU-accelerated ray tracing via PyTorch
+    * [scattering tools](https://github.com/rafael-fuente/diffractsim) ⭐ 1,088 | 🐛 23 | 🌐 Python | 📅 2026-07-24
+    * [rayoptics](https://github.com/mjhoptics/ray-optics) ⭐ 420 | 🐛 6 | 🌐 Python | 📅 2026-12-02 - Optical design and analysis in Python
     * [ray tracing](https://github.com/DCC-Lab/RayTracing) ⭐ 357 | 🐛 2 | 🌐 Python | 📅 2026-11-21
     * [rayopt](https://github.com/quartiq/rayopt) ⭐ 312 | 🐛 13 | 🌐 Python | 📅 2023-08-15
     * [pyrate](https://github.com/mess42/pyrate) ⭐ 205 | 🐛 29 | 🌐 Python | 📅 2021-06-26 - Optical raytracing based on Python
@@ -169,7 +169,7 @@ If you are new to Git and Python I recommend reading this [article](https://ligh
 
 * circuit simulation:
 
-  * pyFDA filter design [code](https://github.com/chipmuenk/pyfda) ⭐ 738 | 🐛 37 | 🌐 Python | 📅 2026-11-25 and [docs](https://pyfda.readthedocs.io/en/latest/manual/input_specs.html)
+  * pyFDA filter design [code](https://github.com/chipmuenk/pyfda) ⭐ 739 | 🐛 37 | 🌐 Python | 📅 2026-11-25 and [docs](https://pyfda.readthedocs.io/en/latest/manual/input_specs.html)
   * Sparameter linear solvers
     * [SignalIntegrity (linear circuit simulation)](https://github.com/TeledyneLeCroy/SignalIntegrity) ⭐ 239 | 🐛 20 | 🌐 Python | 📅 2026-11-30
     * [simphony (linear circuit solver)](https://github.com/BYUCamachoLab/simphony) ⭐ 179 | 🐛 17 | 🌐 Python | 📅 2026-12-01
@@ -180,11 +180,11 @@ If you are new to Git and Python I recommend reading this [article](https://ligh
     * [scikit-rf RF simulator](https://scikit-rf.readthedocs.io/en/latest/)
   * Optical communications
     * [optiCommPy](https://github.com/edsonportosilva/OptiCommPy) ⭐ 230 | 🐛 7 | 🌐 Python | 📅 2026-11-23
-    * [QAMpy](https://github.com/ChalmersPhotonicsLab/QAMpy) ⭐ 89 | 🐛 4 | 🌐 Jupyter Notebook | 📅 2026-12-01 - DSP chain for simulation and equalisation of optical communications signals
+    * [QAMpy](https://github.com/ChalmersPhotonicsLab/QAMpy) ⭐ 90 | 🐛 4 | 🌐 Jupyter Notebook | 📅 2026-12-01 - DSP chain for simulation and equalisation of optical communications signals
   * RF photonic link analysis
     * [Princeton RF photonic notebooks](https://github.com/ericcblow/MWP_RF_Sims/tree/main) ⭐ 14 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2026-07-02
   * Spice
-    * [pyspice](https://github.com/FabriceSalvaire/PySpice) ⭐ 883 | 🐛 208 | 🌐 Python | 📅 2026-09-03
+    * [pyspice](https://github.com/FabriceSalvaire/PySpice) ⭐ 885 | 🐛 208 | 🌐 Python | 📅 2026-09-03
     * [lcapy](https://github.com/mph-/lcapy) ⭐ 306 | 🐛 43 | 🌐 Python | 📅 2026-08-16 - Linear circuit analysis.
     * [openVAF](https://github.com/pascalkuthe/OpenVAF) ⭐ 205 | 🐛 69 | 🌐 Rust | 📅 2024-08-20 Verilog-A
     * [Xyce](https://xyce.sandia.gov/) - open source, SPICE-compatible, high-performance analog circuit simulator.
@@ -210,12 +210,12 @@ If you are new to Git and Python I recommend reading this [article](https://ligh
   * [keras based litho model](https://github.com/Dusandinho/PreFab.git) ⭐ 32 | 🐛 1 | 🌐 Python | 📅 2023-03-02
 
 * free space
-  * [diffractsim](https://github.com/rafael-fuente/diffractsim) ⭐ 1,087 | 🐛 23 | 🌐 Python | 📅 2026-07-24
+  * [diffractsim](https://github.com/rafael-fuente/diffractsim) ⭐ 1,088 | 🐛 23 | 🌐 Python | 📅 2026-07-24
   * [prysm](https://github.com/brandondube/prysm) ⭐ 368 | 🐛 11 | 🌐 Python | 📅 2026-07-26 - Physical optics with integrated modeling, phase retrieval, segmented systems
   * [lightpipes](https://github.com/opticspy/lightpipes) ⭐ 318 | 🐛 52 | 🌐 Python | 📅 2026-02-26
   * [POPPY](https://github.com/mperrin/poppy) ⭐ 192 | 🐛 31 | 🌐 Jupyter Notebook | 📅 2026-08-20 - Physical Optics Propagation in Python for diffraction modeling
   * [TorchOptics](https://github.com/matthewfilipovich/torchoptics) ⭐ 183 | 🐛 1 | 🌐 Python | 📅 2026-05-13
-  * [HCIPy](https://github.com/ehpor/hcipy) ⭐ 151 | 🐛 41 | 🌐 Python | 📅 2026-11-29 - High Contrast Imaging for Python
+  * [HCIPy](https://github.com/ehpor/hcipy) ⭐ 151 | 🐛 41 | 🌐 Python | 📅 2026-12-02 - High Contrast Imaging for Python
   * [Poke](https://github.com/Jashcraf/poke) ⭐ 63 | 🐛 40 | 🌐 Jupyter Notebook | 📅 2026-11-19 - Polarization ray tracing and Gaussian beamlet module
   * [waveprop](https://github.com/HelgeGehring/wavepropagation/) ⭐ 5 | 🐛 0 | 🌐 Python | 📅 2022-03-18
 
@@ -228,12 +228,12 @@ If you are new to Git and Python I recommend reading this [article](https://ligh
 
 * backend:
 
-  * [PySerial](https://github.com/pyserial/pyserial) ⭐ 3,604 | 🐛 360 | 🌐 Python | 📅 2026-05-19 - Issue simple serial commands (RS-232, RS485) to instruments (and read data).
+  * [PySerial](https://github.com/pyserial/pyserial) ⭐ 3,604 | 🐛 361 | 🌐 Python | 📅 2026-05-19 - Issue simple serial commands (RS-232, RS485) to instruments (and read data).
   * [PyVISA](https://pyvisa.readthedocs.io/en/latest/) - Allows you to control the lab instruments with python. As the backend you can use NI or [PyVISA-py](https://pyvisa-py.readthedocs.io/en/latest/).
 
 * lab automation repos:
   * [pymeasure](https://github.com/pymeasure/pymeasure) ⭐ 799 | 🐛 218 | 🌐 Python | 📅 2026-12-01
-  * [hardware testing framework](https://github.com/google/openhtf) ⭐ 733 | 🐛 142 | 🌐 Python | 📅 2026-11-24 - Google
+  * [hardware testing framework](https://github.com/google/openhtf) ⭐ 734 | 🐛 142 | 🌐 Python | 📅 2026-12-02 - Google
   * <https://github.com/AlexShkarin/pyLabLib> ⭐ 214 | 🐛 89 | 🌐 Python | 📅 2026-05-02
   * [instrumental](https://github.com/mabuchilab/Instrumental) ⭐ 138 | 🐛 60 | 🌐 Python | 📅 2025-01-01
   * [labrad](https://github.com/labrad/pylabrad) ⭐ 58 | 🐛 79 | 🌐 Python | 📅 2024-09-02
@@ -241,7 +241,7 @@ If you are new to Git and Python I recommend reading this [article](https://ligh
   * [SiePIC lab](https://github.com/SiEPIC/SiEPIClab) ⭐ 43 | 🐛 2 | 🌐 Python | 📅 2024-03-08
   * [drivers](https://github.com/SweepMe/instrument-drivers) ⭐ 25 | 🐛 6 | 🌐 Python | 📅 2026-12-01
   * LabEXT [docs](https://labext.readthedocs.io/en/latest/) and [code](https://github.com/LabExT/LabExT) ⭐ 24 | 🐛 15 | 🌐 Python | 📅 2026-10-26
-  * [measurement sequencer](https://github.com/SweepMe/pysweepme) ⭐ 18 | 🐛 0 | 🌐 Python | 📅 2026-11-26
+  * [measurement sequencer](https://github.com/SweepMe/pysweepme) ⭐ 18 | 🐛 1 | 🌐 Python | 📅 2026-12-02
   * [pic-wafer](https://github.com/DerekK88/PIC_WaferProbeSystem) ⭐ 17 | 🐛 0 | 🌐 Python | 📅 2019-03-25
   * [laval python lab](https://github.com/Simon-Belanger/ULPythonLab) ⭐ 11 | 🐛 5 | 🌐 Jupyter Notebook | 📅 2020-06-01
   * [autosweep](https://github.com/gdsfactory/autosweep) ⭐ 8 | 🐛 2 | 🌐 Python | 📅 2026-09-16 [docs](https://gdsfactory.github.io/autosweep/)
@@ -256,14 +256,14 @@ If you are new to Git and Python I recommend reading this [article](https://ligh
 * pandas
 * dask
 * Webapp
-  * [streamlit](https://github.com/streamlit/streamlit) ⭐ 46,583 | 🐛 1,216 | 🌐 Python | 📅 2026-12-01
-  * [voila](https://github.com/voila-dashboards/voila) ⭐ 5,950 | 🐛 334 | 🌐 Python | 📅 2026-11-17
+  * [streamlit](https://github.com/streamlit/streamlit) ⭐ 46,603 | 🐛 1,220 | 🌐 Python | 📅 2026-12-02
+  * [voila](https://github.com/voila-dashboards/voila) ⭐ 5,952 | 🐛 334 | 🌐 Python | 📅 2026-11-17
   * [plotly dash](https://dash.plotly.com/)
 
 ## Visualization
 
 * [Klayout](https://www.klayout.de/) for GDS files
-* [Meshlab](https://github.com/cnr-isti-vclab/meshlab) ⭐ 5,944 | 🐛 196 | 🌐 C++ | 📅 2026-11-02 for STL
+* [Meshlab](https://github.com/cnr-isti-vclab/meshlab) ⭐ 5,945 | 🐛 196 | 🌐 C++ | 📅 2026-11-02 for STL
 * [ParaView](https://www.paraview.org/) for data visualization
 
 ## electronics
@@ -271,8 +271,8 @@ If you are new to Git and Python I recommend reading this [article](https://ligh
 * transmission line [wcalc](https://github.com/dmcmahill/wcalc) ⭐ 16 | 🐛 6 | 🌐 C | 📅 2026-11-18
 
 * schematic capture:
-  * elkjs [code](https://github.com/kieler/elkjs) ⭐ 2,928 | 🐛 98 | 🌐 JavaScript | 📅 2026-11-25 [demo](https://rtsys.informatik.uni-kiel.de/elklive/elkgraph.html) - Javascript schematic editor.
-  * [skidl: netlist formatting, writing, and reading](https://github.com/devbisme/skidl) ⭐ 1,736 | 🐛 50 | 🌐 Python | 📅 2026-11-09
+  * elkjs [code](https://github.com/kieler/elkjs) ⭐ 2,934 | 🐛 98 | 🌐 JavaScript | 📅 2026-11-25 [demo](https://rtsys.informatik.uni-kiel.de/elklive/elkgraph.html) - Javascript schematic editor.
+  * [skidl: netlist formatting, writing, and reading](https://github.com/devbisme/skidl) ⭐ 1,743 | 🐛 50 | 🌐 Python | 📅 2026-11-09
 
 * layout
 
@@ -285,14 +285,14 @@ If you are new to Git and Python I recommend reading this [article](https://ligh
 
 * open source pdks
 
-  * [skywater-pdk](https://github.com/google/skywater-pdk) ⭐ 3,821 | 🐛 204 | 🌐 Python | 📅 2026-12-01
+  * [skywater-pdk](https://github.com/google/skywater-pdk) ⭐ 3,822 | 🐛 204 | 🌐 Python | 📅 2026-12-01
 
 ## other links
 
-* [Awesome lists](https://github.com/sindresorhus/awesome) ⭐ 545,881 | 🐛 102 | 📅 2026-09-02
-* <https://github.com/awesome-selfhosted/awesome-selfhosted> ⭐ 342,262 | 🐛 0 | 📅 2026-11-28
-* [Awesome electronics](https://github.com/kitspace/awesome-electronics) ⭐ 8,414 | 🐛 40 | 📅 2026-11-30
-* [Awesome quantum](https://github.com/qosf/awesome-quantum-software) ⭐ 2,440 | 🐛 25 | 📅 2026-09-24
+* [Awesome lists](https://github.com/sindresorhus/awesome) ⭐ 546,563 | 🐛 102 | 📅 2026-09-02
+* <https://github.com/awesome-selfhosted/awesome-selfhosted> ⭐ 342,630 | 🐛 0 | 📅 2026-11-28
+* [Awesome electronics](https://github.com/kitspace/awesome-electronics) ⭐ 8,421 | 🐛 41 | 📅 2026-11-30
+* [Awesome quantum](https://github.com/qosf/awesome-quantum-software) ⭐ 2,440 | 🐛 27 | 📅 2026-09-24
 * [Awesome scientific computing](https://github.com/nschloe/awesome-scientific-computing) ⭐ 1,607 | 🐛 24 | 🌐 Python | 📅 2026-07-20
 * [princeton notebooks](https://github.com/simbilod/ELE559-simulations) ⭐ 43 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2021-09-16
 * <https://hackmd.io/@joamatab/rJngxJudr#/>
@@ -301,4 +301,4 @@ If you are new to Git and Python I recommend reading this [article](https://ligh
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
